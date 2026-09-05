@@ -1,0 +1,13 @@
+.venv/
+.venv-linux/
+.venv314/
+__pycache__/
+*.pyc
+.claude/
+derived/swmm/run2015.out
+derived/swmm/*.log
+derived/reference/
+derived/drain_type_vector.log
+derived/shp/map_context.*
+nohup.out
+.DS_Store
