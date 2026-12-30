@@ -18,7 +18,7 @@ from osgeo import gdal, ogr, osr
 gdal.UseExceptions()
 ogr.UseExceptions()
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 WARDS = f"{ROOT}/derived/wards"
 OUT = f"{ROOT}/derived"
 GPKG = f"{OUT}/chennai_swd.gpkg"

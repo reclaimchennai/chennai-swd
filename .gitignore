@@ -19,3 +19,5 @@ derived/wards/**/*.shp
 derived/wards/**/*.shx
 derived/wards/**/*.dbf
 derived/wards/**/*.prj
+derived/wards/**/*.shp.align.json
+derived/wards/**/*.cpg

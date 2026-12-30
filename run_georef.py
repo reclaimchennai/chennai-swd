@@ -10,8 +10,9 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-PDFS_DIR = "/Users/admin/Desktop/projects/swd/GeoPDF"
-OUT = "/Users/admin/Desktop/projects/swd/derived/affines.json"
+ROOT = os.path.dirname(os.path.abspath(__file__))
+PDFS_DIR = os.environ.get("PDFS_DIR", f"{ROOT}/GeoPDF")      # release asset
+OUT = os.environ.get("AFFINES_OUT", f"{ROOT}/derived/affines.json")
 
 SKIP = {"Council Resolution 31.01.2024.pdf"}
 

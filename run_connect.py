@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from swdlib.network import project_onto_line  # noqa: E402
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 NET = f"{ROOT}/derived/network"
 
 NODE_LINK_TOL = 22.0     # m between two manholes that share a junction

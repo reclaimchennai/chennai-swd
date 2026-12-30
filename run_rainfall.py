@@ -28,7 +28,7 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = f"{ROOT}/derived/rainfall"
 
 GHCN = "https://www.ncei.noaa.gov/access/services/data/v1"

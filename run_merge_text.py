@@ -8,7 +8,7 @@ from osgeo import ogr, osr
 
 ogr.UseExceptions()
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 WARDS = f"{ROOT}/derived/wards"
 GPKG = f"{ROOT}/derived/chennai_swd.gpkg"
 SHP = f"{ROOT}/derived/shp/map_text.shp"

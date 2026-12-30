@@ -130,16 +130,28 @@ def detect_grid(page: fitz.Page, min_len: float = 200.0) -> GridInfo:
                 near.sort()
                 chain.append(near[0][1])
                 last = near[0][1]
-            # prefer longer chains; tie-break on total line length
-            if len(chain) > len(best) or (
-                len(chain) == len(best)
-                and sum(store[p][0] for p in chain) > sum(store[p][0] for p in best)
-            ):
+            # Score a chain by the total length of its lines, NOT by how many
+            # lines it has. The schedule table beside the map is ruled every
+            # ~11.35 pt, so every 25th row lands exactly one grid interval on:
+            # by count that ladder beats the real grid, and the sheet comes out
+            # georeferenced to a table, with perfect-looking residuals.
+            # Grid lines cross the whole map; table rules do not.
+            if sum(store[p][0] for p in chain) > sum(store[p][0] for p in best):
                 best = chain
         return best
 
-    v = longest_chain(vs)
     h = longest_chain(hs)
+    # Real grid lines cross each other. The schedule table also has long
+    # vertical rules, but they stand outside the span of the horizontal grid
+    # lines (ward 145 was solved against them) — so confine each axis to the
+    # extent of the other.
+    def within(store, chain, other):
+        lo = min(other[p][1] for p in chain) - GRID_TOL
+        hi = max(other[p][2] for p in chain) + GRID_TOL
+        return {p: seg for p, seg in store.items() if lo <= p <= hi}
+    v = longest_chain(within(vs, h, hs)) if h else []
+    if v:
+        h = longest_chain(within(hs, v, vs)) or h
     gi = GridInfo(v_lines=v, h_lines=h, page_w=page.rect.width, page_h=page.rect.height)
     if not v or not h:
         return gi
@@ -310,9 +322,14 @@ def _axis_fit(labels, kind: str, use_x: bool, grid_lines: list[float]):
     # Labels are drawn a fixed distance from the line they annotate; find that
     # offset from the labels that agree, then read the value onto the exact
     # vector line position so the final fit keeps the drawing's precision.
+    #
+    # Many sheets label every 250 m but rule only every 500 m, so half their
+    # labels have no line of their own. The search must stay well inside half
+    # an interval: allowing +/-0.5 let those orphans vote for a line 136 pt
+    # away, tie with the true 6 pt offset, and shift wards 133 and 177 by 250 m.
     deltas = []
     for p, _ in inliers:
-        near = [L - p for L in grid_lines if abs(L - p) <= GRID_PT * 0.5]
+        near = [L - p for L in grid_lines if abs(L - p) <= GRID_PT * 0.22]
         if near:
             deltas.append(min(near, key=abs))
     if not deltas:

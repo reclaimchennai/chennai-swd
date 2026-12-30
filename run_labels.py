@@ -17,7 +17,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 PDFS_DIR = f"{ROOT}/GeoPDF"
 WARDS_DIR = f"{ROOT}/derived/wards"
 AFFINES = f"{ROOT}/derived/affines.json"

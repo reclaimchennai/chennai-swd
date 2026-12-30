@@ -16,7 +16,7 @@ from osgeo import ogr, osr
 
 ogr.UseExceptions()
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 NET = f"{ROOT}/derived/network"
 OUT = f"{ROOT}/derived"
 GPKG = f"{OUT}/chennai_swd.gpkg"
@@ -44,6 +44,11 @@ NODE_FIELDS = [
     ("flood_m", ogr.OFTReal, 0), ("flood_road", ogr.OFTString, 24),
     ("swmm_fl_hr", ogr.OFTReal, 0), ("swmm_fl_Ml", ogr.OFTReal, 0),
     ("agree", ogr.OFTString, 14),
+    # set where the sheet was re-georeferenced (ALIGNMENT_NOTES.md), metres moved
+    ("align_dE", ogr.OFTReal, 0), ("align_dN", ogr.OFTReal, 0),
+    # GCC street register / 2021 contracts: cross-check only, never survey values
+    ("street_osm", ogr.OFTString, 80), ("reg_size", ogr.OFTString, 80),
+    ("reg_status", ogr.OFTString, 16), ("proj_id", ogr.OFTString, 40),
 ]
 COND_FIELDS = [
     ("cond_id", ogr.OFTString, 60), ("from_uid", ogr.OFTString, 28),
@@ -53,7 +58,7 @@ COND_FIELDS = [
     ("ds_invert", ogr.OFTReal, 0), ("width_m", ogr.OFTReal, 0),
     ("depth_m", ogr.OFTReal, 0), ("type", ogr.OFTString, 4),
     ("slope", ogr.OFTReal, 0), ("dir_src", ogr.OFTString, 10),
-    ("flags", ogr.OFTString, 60),
+    ("flags", ogr.OFTString, 120),
 ]
 SUB_FIELDS = [
     ("uid", ogr.OFTString, 28), ("ward", ogr.OFTInteger, 0),
@@ -304,6 +309,10 @@ def main():
     # GeoPackage complete after this script recreates it.
     os.system(f"{sys.executable} {os.path.join(ROOT,'run_merge_text.py')} >/dev/null 2>&1")
 
+    # The published 2015 run was made from the existing .inp; --no-swmm leaves
+    # that pair consistent instead of replacing the model but not its results.
+    if "--no-swmm" in sys.argv:
+        return
     rain = None
     rp = f"{RAIN}/swmm_series.json"
     if os.path.exists(rp):

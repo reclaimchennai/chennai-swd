@@ -34,7 +34,7 @@ from swdlib.catchments import voronoi_cells, swmm_subcatchment_params  # noqa: E
 
 ogr.UseExceptions()
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 WARDS = f"{ROOT}/derived/wards"
 OUT = f"{ROOT}/derived"
 WARD_GEOJSON = "/Users/admin/Desktop/projects/cumta/repos/GCC_Flood_Inter_dept/data/GCCWardBoundary_2.js"

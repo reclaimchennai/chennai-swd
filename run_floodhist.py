@@ -20,7 +20,7 @@ from osgeo import ogr, osr  # noqa: E402
 
 ogr.UseExceptions()
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 NET = f"{ROOT}/derived/network"
 FLOOD = "/Users/admin/Desktop/projects/maps-site/old/data/chennai_flood.geojson"
 RADIUS = 40.0     # m: a manhole this close to a flooded street shares its fate

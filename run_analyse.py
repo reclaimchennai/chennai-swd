@@ -14,7 +14,7 @@ import os
 import re
 import sys
 
-ROOT = "/Users/admin/Desktop/projects/swd"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 NET = f"{ROOT}/derived/network"
 RPT = f"{ROOT}/derived/swmm/run2015.rpt"
 
