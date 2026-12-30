@@ -15,7 +15,7 @@
 
 Every level, dimension and drain type is exactly what the sheet's schedule says; `*_raw` columns keep the OCR text so any value can be audited. Geometry is what the sheet draws. 
 
-**Alignment (revised December 2026, see [ALIGNMENT_NOTES.md](ALIGNMENT_NOTES.md)).** The median as-drawn vertex is about **5 m** from the nearest OSM road, and 106 of 107 sheets match the lat/long graticule printed on them to a median of 0.1 m. An earlier version of this section said wards 95, 103, 108, 112, 133, 140, 177 and 60 sat 12–20 m off and blamed the sheets. Both were wrong: they were **50–250 m** off because the grid solver had locked onto the wrong lines (ward 60: a misprint in the sheet's own northing labels). Wards 132 (12 m), 145 (225 m) and 110 (0.8 m) had the same fault. All 11 are corrected from their printed grids **in `derived/` and the viewer**, flagged `sheet_realigned`, and reversible with `run_align_apply.py --revert`. **`as_drawn/`, the v1.0 shapefiles and the map images below still have the old positions for those 11 wards.** Wards 118, 135 and 136 are a genuine 7–9 m off OSM and were left as drawn. A third reference, 1,625 geocoded GCC complaint points, proved too imprecise to test any single ward.
+**Alignment (revised December 2026, see [ALIGNMENT_NOTES.md](ALIGNMENT_NOTES.md)).** The median as-drawn vertex is about **5 m** from the nearest OSM road, and 106 of 107 sheets match the lat/long graticule printed on them to a median of 0.1 m. An earlier version of this section said wards 95, 103, 108, 112, 133, 140, 177 and 60 sat 12–20 m off and blamed the sheets. Both were wrong: they were **50–250 m** off because the grid solver had locked onto the wrong lines (ward 60: a misprint in the sheet's own northing labels). Wards 132 (12 m), 145 (225 m) and 110 (0.8 m) had the same fault. All 11 are corrected from their printed grids in `as_drawn/`, `derived/` and the viewer data, flagged `sheet_realigned`, and reversible with `run_align_apply.py --revert`. **The v1.0 release shapefiles and the map images below still have the old positions for those 11 wards.** Wards 118, 135 and 136 are a genuine 7–9 m off OSM and were left as drawn. A third reference, 1,625 geocoded GCC complaint points, proved too imprecise to test any single ward.
 
 Drain type: the OCR never returns a lone `O`; open channels were recovered from vector glyph geometry (57 rows, 99.94 % agreement with the OCR control).
 
@@ -49,7 +49,7 @@ Provenance, and the most important map here for anyone planning to use the data.
 
 [![As drawn](maps/preview/swd_network_as_drawn.png)](maps/swd_network_as_drawn.png)
 
-Only the 3,959 conduits traced off a sheet, with nothing joined or inferred, and the 247 outfalls actually marked `(OL)`. This is the honest dataset — and the gaps in it are real gaps in the survey, not extraction failures.
+Only the 3,944 conduits (3,959 in the first build, which the image shows) traced off a sheet, with nothing joined or inferred, and the 247 outfalls actually marked `(OL)`. This is the honest dataset — and the gaps in it are real gaps in the survey, not extraction failures.
 
 ### Surveyed section width
 
@@ -96,7 +96,7 @@ as_drawn/                 the network exactly as the sheets draw it  <- ground t
 
 | | `as_drawn/` | `derived/` |
 |---|---|---|
-| conduits | **3,959** — every one traced off a sheet | 5,611 |
+| conduits | **3,944** — every one traced off a sheet | 5,611 |
 | outfalls | **247**, each marked `(OL)` on a sheet | 447 |
 | cross-ward links | none | 179 |
 | geometry | follows the drawn centreline, ~17.9 vertices per conduit | 1,401 inferred links: 1,364 routed along OSM roads, 37 short straight chords |

@@ -16,14 +16,14 @@ hydraulically. Those additions are **removed here**:
 
 | removed | count | what it was |
 |---|---|---|
-| straight-line schedule links | 2,157 | a 2-point chord between manholes consecutive in the schedule, where the drawing could not be traced. Median 111 m long, up to 399 m. **508 of them sit more than 20 m from any drawn drain** — they cut across blocks instead of following the road. |
-| junction links | 124 | a link added where two drawn runs happened to touch |
-| cross-ward conduits | 130 | conduits spanning a ward boundary after the city-wide merge |
-| promoted outfalls | 203 | the lowest node of a component with no surveyed outlet, promoted so it could discharge |
+| inferred schedule links | 1,401 | links between manholes consecutive in the schedule, where the drawing could not be traced. 1,364 are routed along OSM streets, 37 are short straight chords. |
+| junction links | 117 | a link added where two drawn runs happened to touch |
+| cross-ward conduits | 149 | conduits spanning a ward boundary after the city-wide merge |
+| promoted outfalls | 200 | the lowest node of a component with no surveyed outlet, promoted so it could discharge |
 
-So `swd_conduits_as_drawn` has **3,959** conduits against 6,370 in the connected
+So `swd_conduits_as_drawn` has **3,944** conduits against 5,611 in the connected
 network, and `is_outlet` is true for the **247** manholes actually marked `(OL)`
-on a sheet, not 450.
+on a sheet, not 447.
 
 Use this export when you want ground truth. Use `../derived/` when you need
 something that drains.
@@ -62,7 +62,7 @@ wanted outside a GIS.
 | `conf` | OCR confidence of the identifier, 0–1 | derived |
 | `snap_m` | distance from the label to the drain centreline, m | derived |
 | `raw_label` | the identifier exactly as OCR read it, before snapping | derived |
-| `flags` | QA notes from `swdlib/validate.py` | derived |
+| `flags` | QA notes from `swdlib/validate.py`; `sheet_realigned` = the sheet was re-georeferenced in Dec 2026 (`ALIGNMENT_NOTES.md`) | derived |
 | `microws` | published microwatershed it falls in | TNGIS |
 | `subbasin` | river sub-basin | TNGIS |
 | `flood_m` | distance to the nearest historically flooded street, m | maps-site |
@@ -70,7 +70,7 @@ wanted outside a GIS.
 
 4,817 of 5,941 carry surveyed `width`/`depth`; 4,790 carry an `invert`.
 
-### `swd_conduits_as_drawn` — 3,959 links (LineString Z, Z interpolated invert)
+### `swd_conduits_as_drawn` — 3,944 links (LineString Z, Z interpolated invert)
 
 `from_uid` → `to_uid` is directed downstream. Geometry follows the drawn
 centreline — mean 17.9 vertices per conduit, so it bends with the road.

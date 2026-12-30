@@ -16,7 +16,8 @@ Rewrites coordinates in derived/wards/ward_XXX/ (nodes, map_text, and the
 swd_drains / map_context shapefiles when present). An `align.json` marker in the
 ward folder records what was applied, so running twice does nothing. The same
 script then has to be followed by run_rebuild.py (shapefiles are tracked
-separately, see shape_state). as_drawn/ is NOT touched.
+separately, see shape_state). as_drawn/ changes only
+when run_as_drawn.py is run afterwards.
 """
 import hashlib
 import json

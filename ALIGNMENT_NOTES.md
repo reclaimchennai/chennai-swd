@@ -7,8 +7,8 @@
 - The corrections come from each sheet's own printed grid. Nothing is fitted to OSM or to
   the new GCC data. OSM streets, neighbouring sheets, street names and the lat/long
   graticule printed on the sheets all confirm them independently.
-- `derived/` and `web/data/` are rebuilt with the corrections. **`as_drawn/` is not changed**
-  and still has these wards in the wrong place (see "Decision needed").
+- `derived/`, `web/data/` and `as_drawn/` are all rebuilt with the corrections. The v1.0 release
+  shapefiles still have the old positions (see "Still to do").
 - The new GCC data did not contribute to the corrections. The complaint points are too
   loosely placed to test alignment, and the street register barely agrees with the schedule
   above chance, so no surveyed value was filled from it.
@@ -99,15 +99,27 @@ Results are in `derived/enrichment/section_crosscheck.csv` and in `reg_*` / `pro
 
 Raw complaint records are not in this repository: they contain home addresses and free text.
 
-## Decision needed
+## What changed in `as_drawn/`
 
-1. **`as_drawn/`** still has the 11 wards at the old positions. The survey is not being altered
-   by moving them: the old positions contradict the sheets' own grid. But it is the
-   ground-truth export, so it was left for you. To accept: put the v1.0 shapefiles in
-   `derived/wards/`, run `run_align_apply.py`, then `run_as_drawn.py`.
-2. **Release v1.0 shapefiles** carry the old positions too and would need a new release.
-3. To undo: `python run_align_apply.py --revert`, then `run_rebuild.py`. For a single ward, set
-   `"apply": false` in `derived/alignment.json` first and run without `--revert`.
+Corrected with the owner's approval. The survey itself is not altered: the old positions
+contradicted the grid printed on the sheets. Compared record by record with the previous export:
+
+- All 10,223 drain fragments and 13,039 labels are still there. Those in the 11 wards moved by the
+  corrections above; none in any other ward moved. Wards 108, 110 and 140 also lose a slight
+  stretch, so parts of those sheets move a few metres more or less than the figure in the table.
+- 25 manholes in neighbouring wards moved by up to 9.9 m. Manholes are snapped to the city-wide drain lines,
+  and which sheet's copy of a shared border drain is used changed in places.
+- 3,944 conduits, was 3,959: 50 gone, 35 new, all in or beside the moved wards. Some now correctly
+  cross a ward boundary, and this export leaves those out.
+- 713 blank manhole drain types are now filled (678 `C`, 35 `O`). That is unrelated to alignment: the September
+  vector-glyph pass had never been re-exported here. No existing drain type changed.
+
+## Still to do
+
+1. **Release v1.0 shapefiles** (`as_drawn`, `derived` and per-ward) carry the old positions and need a new release.
+   `run_align_apply.py` corrects the per-ward ones when they are unpacked into `derived/wards/`.
+2. To undo: `python run_align_apply.py --revert`, then `run_rebuild.py` and `run_as_drawn.py`. For a single
+   ward, set `"apply": false` in `derived/alignment.json` first and run without `--revert`.
 
 ## Not updated
 
@@ -121,6 +133,7 @@ Raw complaint records are not in this repository: they contain home addresses an
 python run_graticule_check.py      # PDFS_DIR=...     sheets vs their printed lat/long ticks
 python run_align_apply.py          # moves the wards in derived/alignment.json
 python run_rebuild.py              # network -> connect -> route -> web/data
+python run_as_drawn.py             # needs swd_drains.shp and map_context.shp per ward
 python run_enrich.py               # GCC_DATA=...     register cross-check
 python run_export.py --no-swmm     # GeoPackage + shapefiles, keeps the published .inp
 python run_align_check.py          # SHEETS_SRC=<original v1.0 shapefiles> POINTS=...
