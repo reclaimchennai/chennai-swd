@@ -1,0 +1,12 @@
+{
+ "affine": {
+  "ae": 1.7640417725091726,
+  "be": 421874.4002257973,
+  "an": -1.7638177450790073,
+  "bn": 1449096.4808261758,
+  "swap": false
+ },
+ "dE": 0.0,
+ "dN": 50.0,
+ "cause": "the sheet's own UTM northing labels are printed 50 m low (...450/...950); its lat/long graticule gives the true value"
+}

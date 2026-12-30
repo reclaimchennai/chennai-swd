@@ -1,0 +1,12 @@
+{
+ "affine": {
+  "ae": 1.7640417725091788,
+  "be": 413774.2732147897,
+  "an": -1.7640417725079858,
+  "bn": 1444821.5495342922,
+  "swap": false
+ },
+ "dE": 0.0,
+ "dN": -113.8,
+ "cause": "solver locked onto the ruled lines of the schedule table, not the map grid"
+}

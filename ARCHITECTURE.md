@@ -200,3 +200,11 @@ drain top, wall thickness 0 (not surveyed, not drawn).
 - Provenance map now separates junction links from straight schedule chords.
 - `maps/preview/` holds 1000 px, 256-colour previews (~250 KB each) embedded in the README; each
   links to the full 2800 × 4000 px PNG.
+
+## 2026-12-30 — alignment corrected
+
+Supersedes the two "offset sheets" entries above: the affines were wrong, not the drawings. Method,
+numbers and open decisions are in `ALIGNMENT_NOTES.md`. New: `run_graticule_check.py`,
+`run_align_apply.py`, `run_align_check.py`, `run_rebuild.py`, `run_enrich.py`, `swdlib/align.py`,
+`derived/alignment.json`. Pipeline scripts now resolve paths from their own folder. **Not deployed**:
+the live site still serves the earlier `web/data/` until this is pulled there.

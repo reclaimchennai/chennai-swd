@@ -1,0 +1,1072 @@
+[
+ {
+  "ward": 28,
+  "sheet": "Ward-28.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 10,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 29,
+  "sheet": "Ward-29.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 7,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 33,
+  "sheet": "Ward-33.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 9,
+  "n_lat": 8,
+  "share_lon": 0.75,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 34,
+  "sheet": "Ward-34.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 9,
+  "n_lat": 14,
+  "share_lon": 0.75,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 35,
+  "sheet": "Ward-35.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 14,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 37,
+  "sheet": "Ward-37.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 9,
+  "n_lat": 11,
+  "share_lon": 0.75,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 38,
+  "sheet": "Ward-38.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 16,
+  "n_lat": 22,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 39,
+  "sheet": "Ward-39.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 8,
+  "n_lat": 16,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 40,
+  "sheet": "Ward-40.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 41,
+  "sheet": "Ward-41.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 6,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 42,
+  "sheet": "Ward-42.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 8,
+  "n_lat": 9,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 43,
+  "sheet": "Ward-43.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 18,
+  "n_lat": 8,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 44,
+  "sheet": "Ward-44.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 15,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 45,
+  "sheet": "Ward-45.pdf",
+  "dE": 0.0,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 10,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 46,
+  "sheet": "Ward-46.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 16,
+  "n_lat": 14,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 47,
+  "sheet": "Ward-47.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 5,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 48,
+  "sheet": "Ward-48.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 7,
+  "n_lat": 10,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 49,
+  "sheet": "Ward- 49.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 16,
+  "n_lat": 5,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 50,
+  "sheet": "Ward-50.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 8,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 51,
+  "sheet": "Ward-51.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 6,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 52,
+  "sheet": "Ward-52.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 8,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 53,
+  "sheet": "Ward-53.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 7,
+  "n_lat": 14,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 54,
+  "sheet": "Ward-54.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 16,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 55,
+  "sheet": "Ward - 55.pdf",
+  "dE": 0.0,
+  "dN": 0.0,
+  "n_lon": 7,
+  "n_lat": 12,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 56,
+  "sheet": "Ward-56.pdf",
+  "dE": 0.0,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 57,
+  "sheet": "Ward_57.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 10,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 58,
+  "sheet": "Ward-58.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 20,
+  "n_lat": 8,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 59,
+  "sheet": "Ward-59.pdf",
+  "dE": 0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 60,
+  "sheet": "Ward-60.pdf",
+  "dE": -0.0,
+  "dN": -0.5,
+  "n_lon": 10,
+  "n_lat": 26,
+  "share_lon": 0.77,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 61,
+  "sheet": "Ward-61.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 9,
+  "n_lat": 16,
+  "share_lon": 0.75,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 62,
+  "sheet": "Ward-62.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 5,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 63,
+  "sheet": "Ward- 63.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 6,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 64,
+  "sheet": "Ward-64.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 6,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 65,
+  "sheet": "Ward-65.pdf",
+  "dE": -0.2,
+  "dN": -0.7,
+  "n_lon": 8,
+  "n_lat": 8,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 66,
+  "sheet": "Ward-66.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 7,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 67,
+  "sheet": "Ward-67.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 9,
+  "n_lat": 8,
+  "share_lon": 0.69,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 68,
+  "sheet": "Ward-68.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 8,
+  "n_lat": 7,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 69,
+  "sheet": "Ward-69.pdf",
+  "dE": -0.1,
+  "dN": -0.7,
+  "n_lon": 7,
+  "n_lat": 12,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 70,
+  "sheet": "Ward-70.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 8,
+  "n_lat": 14,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 71,
+  "sheet": "Ward-71.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 6,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 72,
+  "sheet": "Ward-72.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 5,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 73,
+  "sheet": "Ward-73.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 74,
+  "sheet": "Ward-74.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 7,
+  "n_lat": 10,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 75,
+  "sheet": "Ward-75.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 6,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 76,
+  "sheet": "Ward-76.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 77,
+  "sheet": "Ward-77.pdf",
+  "dE": 0.0,
+  "dN": 0.0,
+  "n_lon": 16,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 78,
+  "sheet": "Ward-78.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 5,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 90,
+  "sheet": "Ward-90.pdf",
+  "dE": -0.1,
+  "dN": -0.0,
+  "n_lon": 6,
+  "n_lat": 9,
+  "share_lon": 0.67,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 93,
+  "sheet": "Ward-93.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 11,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 94,
+  "sheet": "Ward-94.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 7,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 95,
+  "sheet": "Ward-95.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 10,
+  "n_lat": 11,
+  "share_lon": 0.77,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 96,
+  "sheet": "Ward-96.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 11,
+  "n_lat": 5,
+  "share_lon": 0.79,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 97,
+  "sheet": "Ward-97.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 9,
+  "n_lat": 6,
+  "share_lon": 0.82,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 98,
+  "sheet": "Ward-98.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 16,
+  "n_lat": 14,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 99,
+  "sheet": "Ward-99.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 14,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 100,
+  "sheet": "Ward-100.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 17,
+  "n_lat": 11,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 101,
+  "sheet": "Ward-101.pdf",
+  "dE": -0.1,
+  "dN": -0.0,
+  "n_lon": 6,
+  "n_lat": 19,
+  "share_lon": 0.67,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 102,
+  "sheet": "Ward-102.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 16,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 103,
+  "sheet": "Ward-103.pdf",
+  "dE": 0.0,
+  "dN": 0.1,
+  "n_lon": 15,
+  "n_lat": 6,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 104,
+  "sheet": "Ward-104.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 7,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 105,
+  "sheet": "Ward-105.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 8,
+  "n_lat": 8,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 106,
+  "sheet": "Ward-106.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 7,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 107,
+  "sheet": "Ward-107.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 17,
+  "n_lat": 7,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 108,
+  "sheet": "Ward-108.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 13,
+  "n_lat": 5,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 109,
+  "sheet": "Ward - 109.pdf",
+  "dE": 0.0,
+  "dN": 0.0,
+  "n_lon": 13,
+  "n_lat": 11,
+  "share_lon": 0.76,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 110,
+  "sheet": "WARD - 110.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 8,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 111,
+  "sheet": "Ward - 111.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 11,
+  "n_lat": 19,
+  "share_lon": 0.85,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 112,
+  "sheet": "Ward - 112.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 7,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 113,
+  "sheet": "Ward - 113.pdf",
+  "dE": -0.2,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 6,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 114,
+  "sheet": "Ward - 114.pdf",
+  "dE": -0.1,
+  "dN": -0.0,
+  "n_lon": 18,
+  "n_lat": 14,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 115,
+  "sheet": "Ward - 115.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 16,
+  "n_lat": 10,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 116,
+  "sheet": "Ward - 116.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 5,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 117,
+  "sheet": "Ward - 117.pdf",
+  "dE": -0.1,
+  "dN": -0.7,
+  "n_lon": 16,
+  "n_lat": 9,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 118,
+  "sheet": "Ward - 118.pdf",
+  "dE": -0.1,
+  "dN": 0.2,
+  "n_lon": 9,
+  "n_lat": 7,
+  "share_lon": 0.75,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 119,
+  "sheet": "Ward - 119.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 8,
+  "n_lat": 7,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 120,
+  "sheet": "Ward - 120.pdf",
+  "dE": 1.3,
+  "dN": 0.2,
+  "n_lon": 7,
+  "n_lat": 5,
+  "share_lon": 0.5,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 121,
+  "sheet": "Ward-121.pdf",
+  "dE": -0.1,
+  "dN": -0.0,
+  "n_lon": 14,
+  "n_lat": 6,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 122,
+  "sheet": "Ward - 122.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 7,
+  "n_lat": 10,
+  "share_lon": 0.78,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 123,
+  "sheet": "Ward - 123.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 10,
+  "n_lat": 7,
+  "share_lon": 0.83,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 124,
+  "sheet": "Ward - 124.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 9,
+  "n_lat": 9,
+  "share_lon": 0.82,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 125,
+  "sheet": "Ward - 125.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 16,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 126,
+  "sheet": "Ward - 126.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 10,
+  "n_lat": 6,
+  "share_lon": 0.83,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 127,
+  "sheet": "Ward-127.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 20,
+  "n_lat": 11,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 128,
+  "sheet": "Ward-128.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 7,
+  "n_lat": 18,
+  "share_lon": 0.78,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 129,
+  "sheet": "Ward-129.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 14,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 132,
+  "sheet": "Ward-132.pdf",
+  "dE": 0.0,
+  "dN": 0.1,
+  "n_lon": 16,
+  "n_lat": 8,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 133,
+  "sheet": "Ward-133.pdf",
+  "dE": -0.0,
+  "dN": -0.3,
+  "n_lon": 12,
+  "n_lat": 20,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 135,
+  "sheet": "Ward-135.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 8,
+  "n_lat": 6,
+  "share_lon": 0.8,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 136,
+  "sheet": "Ward-136.pdf",
+  "dE": -0.0,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 140,
+  "sheet": "Ward-140.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 5,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 141,
+  "sheet": "Ward-141.pdf",
+  "dE": 0.3,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 6,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 142,
+  "sheet": "Ward-142.pdf",
+  "dE": -0.2,
+  "dN": 0.1,
+  "n_lon": 8,
+  "n_lat": 7,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 145,
+  "sheet": "Ward-145.pdf",
+  "dE": -0.1,
+  "dN": 0.0,
+  "n_lon": 6,
+  "n_lat": 15,
+  "share_lon": 0.67,
+  "share_lat": 0.88
+ },
+ {
+  "ward": 160,
+  "sheet": "160_Ward.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 5,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 170,
+  "sheet": "WARD 170.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 12,
+  "n_lat": 11,
+  "share_lon": 0.8,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 171,
+  "sheet": "WARD 171.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 9,
+  "n_lat": 24,
+  "share_lon": 0.75,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 172,
+  "sheet": "Ward-172.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 12,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 173,
+  "sheet": "WARD-173.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 26,
+  "n_lat": 7,
+  "share_lon": 0.96,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 174,
+  "sheet": "WARD 174.pdf",
+  "dE": 0.6,
+  "dN": -0.5,
+  "n_lon": 14,
+  "n_lat": 17,
+  "share_lon": 0.82,
+  "share_lat": 0.94
+ },
+ {
+  "ward": 175,
+  "sheet": "Ward-175.pdf",
+  "dE": 6.8,
+  "dN": 1.2,
+  "n_lon": 17,
+  "n_lat": 11,
+  "share_lon": 0.89,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 176,
+  "sheet": "Ward-176 Final.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 18,
+  "n_lat": 8,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 177,
+  "sheet": "WARD 177.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 14,
+  "n_lat": 8,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 178,
+  "sheet": "Ward 178 Final.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 8,
+  "n_lat": 9,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 179,
+  "sheet": "Ward 179.pdf",
+  "dE": -0.2,
+  "dN": 0.0,
+  "n_lon": 7,
+  "n_lat": 8,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 180,
+  "sheet": "Ward-180.pdf",
+  "dE": -0.0,
+  "dN": 0.1,
+  "n_lon": 8,
+  "n_lat": 8,
+  "share_lon": 0.73,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 181,
+  "sheet": "Ward-181.pdf",
+  "dE": -0.4,
+  "dN": 0.0,
+  "n_lon": 14,
+  "n_lat": 13,
+  "share_lon": 1.0,
+  "share_lat": 1.0
+ },
+ {
+  "ward": 182,
+  "sheet": "Ward-182.pdf",
+  "dE": -0.1,
+  "dN": 0.1,
+  "n_lon": 7,
+  "n_lat": 5,
+  "share_lon": 0.7,
+  "share_lat": 1.0
+ }
+]

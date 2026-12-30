@@ -4,7 +4,7 @@
   "role": "road_name",
   "text": "Landons Rd",
   "east": 417589.57,
-  "north": 1446035.21,
+  "north": 1446145.067,
   "conf": 1.0,
   "size_pt": 34.68
  },
@@ -13,7 +13,7 @@
   "role": "road_name",
   "text": "LimitedKilpauk Garden Road",
   "east": 417924.93,
-  "north": 1446278.57,
+  "north": 1446388.48,
   "conf": 1.0,
   "size_pt": 64.08
  },
@@ -22,7 +22,7 @@
   "role": "road_name",
   "text": "Harleys Rd",
   "east": 417973.18,
-  "north": 1446352.53,
+  "north": 1446462.455,
   "conf": 1.0,
   "size_pt": 31.68
  },
@@ -31,7 +31,7 @@
   "role": "road_name",
   "text": "Balfour Rd",
   "east": 418127.79,
-  "north": 1446459.18,
+  "north": 1446569.128,
   "conf": 1.0,
   "size_pt": 31.68
  },
@@ -40,7 +40,7 @@
   "role": "road_name",
   "text": "Rajarathinam",
   "east": 417736.35,
-  "north": 1445908.67,
+  "north": 1446018.5,
   "conf": 1.0,
   "size_pt": 44.16
  },
@@ -49,7 +49,7 @@
   "role": "road_name",
   "text": "Street",
   "east": 417802.17,
-  "north": 1445909.51,
+  "north": 1446019.341,
   "conf": 1.0,
   "size_pt": 19.68
  },
@@ -58,7 +58,7 @@
   "role": "road_name",
   "text": "KilpaukGarden Road",
   "east": 417504.49,
-  "north": 1446361.84,
+  "north": 1446471.767,
   "conf": 1.0,
   "size_pt": 36.84
  },
@@ -67,7 +67,7 @@
   "role": "road_name",
   "text": "Branson Garden Street3.82",
   "east": 417974.14,
-  "north": 1446590.06,
+  "north": 1446700.036,
   "conf": 1.0,
   "size_pt": 63.96
  },
@@ -76,7 +76,7 @@
   "role": "road_name",
   "text": "Damodaran Street",
   "east": 418047.68,
-  "north": 1446498.54,
+  "north": 1446608.497,
   "conf": 1.0,
   "size_pt": 53.28
  },
@@ -85,7 +85,7 @@
   "role": "road_name",
   "text": "Vasu Street",
   "east": 417664.6,
-  "north": 1445786.67,
+  "north": 1445896.474,
   "conf": 1.0,
   "size_pt": 35.04
  },
@@ -94,7 +94,7 @@
   "role": "road_name",
   "text": "KilpaukGarden Road",
   "east": 418132.77,
-  "north": 1446229.69,
+  "north": 1446339.589,
   "conf": 1.0,
   "size_pt": 38.88
  },
@@ -103,7 +103,7 @@
   "role": "road_name",
   "text": "Barnaby Road",
   "east": 418422.83,
-  "north": 1446063.36,
+  "north": 1446173.223,
   "conf": 1.0,
   "size_pt": 39.96
  },
@@ -112,7 +112,7 @@
   "role": "road_name",
   "text": "Halls Road",
   "east": 417227.97,
-  "north": 1446011.19,
+  "north": 1446121.042,
   "conf": 1.0,
   "size_pt": 32.4
  },
@@ -121,7 +121,7 @@
   "role": "road_name",
   "text": "Halls Road",
   "east": 416724.56,
-  "north": 1446274.55,
+  "north": 1446384.459,
   "conf": 1.0,
   "size_pt": 32.28
  },
@@ -130,7 +130,7 @@
   "role": "road_name",
   "text": "Umayal Street",
   "east": 417113.15,
-  "north": 1445867.09,
+  "north": 1445976.911,
   "conf": 1.0,
   "size_pt": 43.2
  },
@@ -139,7 +139,7 @@
   "role": "road_name",
   "text": "Central Street",
   "east": 417049.86,
-  "north": 1446510.39,
+  "north": 1446620.349,
   "conf": 1.0,
   "size_pt": 42.6
  },
@@ -148,7 +148,7 @@
   "role": "road_name",
   "text": "Temple Street",
   "east": 416997.16,
-  "north": 1446030.13,
+  "north": 1446139.986,
   "conf": 1.0,
   "size_pt": 42.36
  },
@@ -157,7 +157,7 @@
   "role": "road_name",
   "text": "Lakshmi Street",
   "east": 417004.68,
-  "north": 1445866.03,
+  "north": 1445975.851,
   "conf": 1.0,
   "size_pt": 46.32
  },
@@ -166,7 +166,7 @@
   "role": "road_name",
   "text": "Mandapam Road",
   "east": 417231.14,
-  "north": 1446471.45,
+  "north": 1446581.401,
   "conf": 1.0,
   "size_pt": 51.12
  },
@@ -175,7 +175,7 @@
   "role": "road_name",
   "text": "Damodaramoorthy RdDamodarPonnappa StreetMurthy",
   "east": 417138.55,
-  "north": 1446597.47,
+  "north": 1446707.448,
   "conf": 1.0,
   "size_pt": 74.52
  },
@@ -184,7 +184,7 @@
   "role": "road_name",
   "text": "Valliammal street",
   "east": 417000.87,
-  "north": 1445925.7,
+  "north": 1446035.534,
   "conf": 1.0,
   "size_pt": 53.04
  },
@@ -193,7 +193,7 @@
   "role": "road_name",
   "text": "5.7ipoauk cofden Roa ee",
   "east": 417516.34,
-  "north": 1446459.81,
+  "north": 1446569.758,
   "conf": 0.65,
   "size_pt": 83.52
  },
@@ -202,7 +202,7 @@
   "role": "road_name",
   "text": "Kilpauk Garden Road",
   "east": 417185.0,
-  "north": 1446412.41,
+  "north": 1446522.348,
   "conf": 1.0,
   "size_pt": 65.28
  },
@@ -211,7 +211,7 @@
   "role": "road_name",
   "text": "New Avadi Road",
   "east": 416941.61,
-  "north": 1445653.99,
+  "north": 1445763.766,
   "conf": 1.0,
   "size_pt": 49.2
  },
@@ -220,7 +220,7 @@
   "role": "road_name",
   "text": "Taylors RoadSolai St",
   "east": 417266.91,
-  "north": 1445880.31,
+  "north": 1445990.134,
   "conf": 1.0,
   "size_pt": 49.32
  },
@@ -229,7 +229,7 @@
   "role": "road_name",
   "text": "Temple Lane",
   "east": 416987.64,
-  "north": 1445976.07,
+  "north": 1446085.915,
   "conf": 1.0,
   "size_pt": 37.68
  },
@@ -238,7 +238,7 @@
   "role": "road_name",
   "text": "New Avadi Road",
   "east": 416937.48,
-  "north": 1446269.36,
+  "north": 1446379.268,
   "conf": 1.0,
   "size_pt": 50.64
  },
@@ -247,7 +247,7 @@
   "role": "road_name",
   "text": "Taylors Road",
   "east": 417462.9,
-  "north": 1446271.58,
+  "north": 1446381.488,
   "conf": 1.0,
   "size_pt": 39.0
  },
@@ -256,7 +256,7 @@
   "role": "road_name",
   "text": "Taylors Road",
   "east": 417365.86,
-  "north": 1446107.37,
+  "north": 1446217.243,
   "conf": 1.0,
   "size_pt": 36.36
  },
@@ -265,7 +265,7 @@
   "role": "road_name",
   "text": "EVR Periyar Salai",
   "east": 418009.48,
-  "north": 1445780.75,
+  "north": 1445890.553,
   "conf": 1.0,
   "size_pt": 53.64
  },
@@ -274,7 +274,7 @@
   "role": "road_name",
   "text": "Kellys Road",
   "east": 418234.68,
-  "north": 1446529.54,
+  "north": 1446639.503,
   "conf": 1.0,
   "size_pt": 31.8
  },
@@ -283,7 +283,7 @@
   "role": "road_name",
   "text": "Kilpauk Garden Rd",
   "east": 416496.08,
-  "north": 1446337.71,
+  "north": 1446447.632,
   "conf": 1.0,
   "size_pt": 64.08
  },
@@ -292,7 +292,7 @@
   "role": "road_name",
   "text": "Periyar Evr Salai",
   "east": 418157.42,
-  "north": 1445751.44,
+  "north": 1445861.237,
   "conf": 1.0,
   "size_pt": 56.76
  },
@@ -301,7 +301,7 @@
   "role": "road_name",
   "text": "st Cross St3rd Cross StPurasaiwakkamHigh Rd21 Semmanpettal361 2nd Crass St",
   "east": 418269.6,
-  "north": 1446683.91,
+  "north": 1446793.906,
   "conf": 1.0,
   "size_pt": 67.8
  },
@@ -310,7 +310,7 @@
   "role": "road_name",
   "text": "Cross St",
   "east": 418212.88,
-  "north": 1446707.72,
+  "north": 1446817.722,
   "conf": 1.0,
   "size_pt": 28.92
  },
@@ -319,7 +319,7 @@
   "role": "road_name",
   "text": "14th St",
   "east": 416782.23,
-  "north": 1446033.63,
+  "north": 1446143.487,
   "conf": 1.0,
   "size_pt": 24.72
  },
@@ -328,7 +328,7 @@
   "role": "road_name",
   "text": "ThandavarayaRani Anna NagarePillai Chatiram6QJ5th StreetSt3rdSt7th Street5th St4th St10th St8th Street\u00e03rd Street5th StChatiramThandavaraya Pillai Chatiram12th \u22646th St10th Street13th \u22647th St1oth st8th St52th Streeto+12th StVTht StreetA1114th4thSt",
   "east": 416706.89,
-  "north": 1446131.6,
+  "north": 1446241.478,
   "conf": 1.0,
   "size_pt": 132.24
  },
@@ -337,7 +337,7 @@
   "role": "road_name",
   "text": "A10Thandavaraya6.l2nd st_Pillai Chatiram 1625 Kamaraj Nagar4th StreetThandavaraya3rd Street Pillai Chatiram 17\u00a7 6th StreetDID\u0428DThandavarayaKamaraj Nagar4th Street Pillai Chatiram 2ndxIst Street",
   "east": 416727.52,
-  "north": 1445966.65,
+  "north": 1446076.493,
   "conf": 1.0,
   "size_pt": 174.12
  },
@@ -346,7 +346,7 @@
   "role": "road_name",
   "text": "Kummalamman Koil Street",
   "east": 417287.44,
-  "north": 1445745.09,
+  "north": 1445854.885,
   "conf": 1.0,
   "size_pt": 91.68
  },
@@ -355,7 +355,7 @@
   "role": "road_name",
   "text": "Ist Street",
   "east": 416605.61,
-  "north": 1446039.02,
+  "north": 1446148.878,
   "conf": 1.0,
   "size_pt": 33.48
  },
@@ -364,7 +364,7 @@
   "role": "road_name",
   "text": "Anthony Church",
   "east": 418360.08,
-  "north": 1446694.07,
+  "north": 1446804.069,
   "conf": 1.0,
   "size_pt": 54.0
  },
@@ -373,7 +373,7 @@
   "role": "road_name",
   "text": "St",
   "east": 418356.69,
-  "north": 1446757.02,
+  "north": 1446867.032,
   "conf": 1.0,
   "size_pt": 6.36
  },
@@ -382,7 +382,7 @@
   "role": "road_name",
   "text": "Thandavaraya Pillai Chatiram20",
   "east": 416666.36,
-  "north": 1445904.01,
+  "north": 1446013.839,
   "conf": 1.0,
   "size_pt": 111.72
  },
@@ -391,7 +391,7 @@
   "role": "road_name",
   "text": "KilpaukGarden Rd",
   "east": 417387.76,
-  "north": 1446356.02,
+  "north": 1446465.946,
   "conf": 1.0,
   "size_pt": 35.52
  },
@@ -400,7 +400,7 @@
   "role": "road_name",
   "text": "4th St1OthSt12thSt2 St 13thSt",
   "east": 416791.86,
-  "north": 1446113.72,
+  "north": 1446223.594,
   "conf": 1.0,
   "size_pt": 44.52
  },
@@ -409,7 +409,7 @@
   "role": "road_name",
   "text": "Road:Halls",
   "east": 416814.51,
-  "north": 1446169.27,
+  "north": 1446279.156,
   "conf": 1.0,
   "size_pt": 24.0
  },
@@ -418,7 +418,7 @@
   "role": "road_name",
   "text": "ManonmaniammalStreet",
   "east": 418641.36,
-  "north": 1446488.38,
+  "north": 1446598.335,
   "conf": 1.0,
   "size_pt": 59.76
  },
@@ -427,7 +427,7 @@
   "role": "road_name",
   "text": "Colony 4th StSylvan Lodge",
   "east": 418359.97,
-  "north": 1446280.9,
+  "north": 1446390.81,
   "conf": 1.0,
   "size_pt": 97.08
  },
@@ -436,7 +436,7 @@
   "role": "road_name",
   "text": "7th StreetPillai8th StreetChatiram 1st10th StreetThandavaraya12th Streetst Street",
   "east": 416635.14,
-  "north": 1446102.08,
+  "north": 1446211.952,
   "conf": 1.0,
   "size_pt": 73.08
  },
@@ -445,7 +445,7 @@
   "role": "road_name",
   "text": "RamanathanStreet",
   "east": 416836.2,
-  "north": 1445758.42,
+  "north": 1445868.218,
   "conf": 1.0,
   "size_pt": 41.04
  },
@@ -454,7 +454,7 @@
   "role": "road_name",
   "text": "Halls Lane",
   "east": 417065.53,
-  "north": 1446211.49,
+  "north": 1446321.385,
   "conf": 1.0,
   "size_pt": 35.16
  },
@@ -463,7 +463,7 @@
   "role": "road_name",
   "text": "AppavooAvenue",
   "east": 417034.84,
-  "north": 1446560.96,
+  "north": 1446670.93,
   "conf": 1.0,
   "size_pt": 27.84
  },
@@ -472,7 +472,7 @@
   "role": "road_name",
   "text": "Parasu Pillai Street",
   "east": 417291.57,
-  "north": 1446324.17,
+  "north": 1446434.089,
   "conf": 1.0,
   "size_pt": 63.6
  },
@@ -481,7 +481,7 @@
   "role": "road_name",
   "text": "Rems Street",
   "east": 417398.24,
-  "north": 1446280.37,
+  "north": 1446390.28,
   "conf": 1.0,
   "size_pt": 43.08
  },
@@ -490,7 +490,7 @@
   "role": "road_name",
   "text": "Taylors Road",
   "east": 417401.94,
-  "north": 1446328.09,
+  "north": 1446438.01,
   "conf": 1.0,
   "size_pt": 43.2
  },
@@ -499,7 +499,7 @@
   "role": "road_name",
   "text": "RagavanVeera",
   "east": 417171.67,
-  "north": 1445861.37,
+  "north": 1445971.19,
   "conf": 1.0,
   "size_pt": 27.36
  },
@@ -508,7 +508,7 @@
   "role": "road_name",
   "text": "Thandavaraya Pillai ChatiramThandavaraya\u2022Pillai Chatiram 26ThandavarayaPillai Chatiram 28ThandavarayaPillai Chatiram 30",
   "east": 416638.31,
-  "north": 1445783.5,
+  "north": 1445893.304,
   "conf": 1.0,
   "size_pt": 106.8
  },
@@ -517,7 +517,7 @@
   "role": "road_name",
   "text": "24",
   "east": 416748.9,
-  "north": 1445842.65,
+  "north": 1445952.466,
   "conf": 1.0,
   "size_pt": 7.8
  },
@@ -526,7 +526,7 @@
   "role": "road_name",
   "text": "Thandavaraya Pillai Chatiram 22A12",
   "east": 416658.1,
-  "north": 1445872.17,
+  "north": 1445981.993,
   "conf": 1.0,
   "size_pt": 111.72
  },
@@ -535,7 +535,7 @@
   "role": "road_name",
   "text": "Thiru",
   "east": 417195.8,
-  "north": 1445788.26,
+  "north": 1445898.065,
   "conf": 1.0,
   "size_pt": 14.4
  },
@@ -544,7 +544,7 @@
   "role": "road_name",
   "text": "Veediamman KoilSt",
   "east": 417280.24,
-  "north": 1445781.38,
+  "north": 1445891.183,
   "conf": 1.0,
   "size_pt": 68.64
  },
@@ -553,7 +553,7 @@
   "role": "road_name",
   "text": "Muthu",
   "east": 417210.19,
-  "north": 1445837.57,
+  "north": 1445947.385,
   "conf": 1.0,
   "size_pt": 19.2
  },
@@ -562,7 +562,7 @@
   "role": "road_name",
   "text": "Prof. Subramaniam",
   "east": 417591.47,
-  "north": 1445908.46,
+  "north": 1446018.29,
   "conf": 1.0,
   "size_pt": 61.56
  },
@@ -571,7 +571,7 @@
   "role": "road_name",
   "text": "St",
   "east": 417660.58,
-  "north": 1445908.14,
+  "north": 1446017.97,
   "conf": 1.0,
   "size_pt": 6.0
  },
@@ -580,7 +580,7 @@
   "role": "road_name",
   "text": "Barnaby Rd",
   "east": 418371.3,
-  "north": 1445978.08,
+  "north": 1446087.925,
   "conf": 1.0,
   "size_pt": 37.8
  },
@@ -589,7 +589,7 @@
   "role": "road_name",
   "text": "Barnaby Avenue",
   "east": 418484.63,
-  "north": 1446000.83,
+  "north": 1446110.68,
   "conf": 1.0,
   "size_pt": 54.24
  },
@@ -598,7 +598,7 @@
   "role": "road_name",
   "text": "Ormes Rd",
   "east": 418153.3,
-  "north": 1446131.71,
+  "north": 1446241.588,
   "conf": 1.0,
   "size_pt": 33.72
  },
@@ -607,7 +607,7 @@
   "role": "road_name",
   "text": "Kilpauk Garden Rd",
   "east": 417597.19,
-  "north": 1446325.44,
+  "north": 1446435.36,
   "conf": 1.0,
   "size_pt": 63.84
  },
@@ -616,7 +616,7 @@
   "role": "road_name",
   "text": "Kilpauk Garden RdTaylors Road",
   "east": 417452.32,
-  "north": 1446046.75,
+  "north": 1446156.61,
   "conf": 1.0,
   "size_pt": 64.08
  },
@@ -625,7 +625,7 @@
   "role": "road_name",
   "text": "KilpaukGardenRd",
   "east": 417703.12,
-  "north": 1446157.95,
+  "north": 1446267.834,
   "conf": 1.0,
   "size_pt": 23.28
  },
@@ -634,7 +634,7 @@
   "role": "road_name",
   "text": "Landons Road",
   "east": 417732.96,
-  "north": 1446057.33,
+  "north": 1446167.192,
   "conf": 1.0,
   "size_pt": 48.48
  },
@@ -643,7 +643,7 @@
   "role": "road_name",
   "text": "Ormes Rd",
   "east": 418542.73,
-  "north": 1446227.57,
+  "north": 1446337.469,
   "conf": 1.0,
   "size_pt": 33.72
  },
@@ -652,7 +652,7 @@
   "role": "road_name",
   "text": "iMedawakkamTank Road",
   "east": 418163.77,
-  "north": 1446680.53,
+  "north": 1446790.526,
   "conf": 1.0,
   "size_pt": 36.72
  },
@@ -661,7 +661,7 @@
   "role": "road_name",
   "text": "Chatur Pujadoss Rd",
   "east": 417108.91,
-  "north": 1445648.81,
+  "north": 1445758.585,
   "conf": 1.0,
   "size_pt": 68.52
  },
@@ -670,7 +670,7 @@
   "role": "road_name",
   "text": "7th",
   "east": 416600.32,
-  "north": 1446163.98,
+  "north": 1446273.865,
   "conf": 1.0,
   "size_pt": 9.48
  },
@@ -679,7 +679,7 @@
   "role": "road_name",
   "text": "St, St, St",
   "east": 416827.0,
-  "north": 1446119.54,
+  "north": 1446229.416,
   "conf": 1.0,
   "size_pt": 24.72
  },
@@ -688,7 +688,7 @@
   "role": "road_name",
   "text": "ThandavarayaPillai Chatiram",
   "east": 416587.31,
-  "north": 1445708.06,
+  "north": 1445817.847,
   "conf": 1.0,
   "size_pt": 49.44
  },
@@ -697,7 +697,7 @@
   "role": "road_name",
   "text": "Periyar Evr Salai",
   "east": 417138.12,
-  "north": 1445556.86,
+  "north": 1445666.615,
   "conf": 1.0,
   "size_pt": 56.04
  },
@@ -706,7 +706,7 @@
   "role": "road_name",
   "text": "Landons Road",
   "east": 417672.32,
-  "north": 1445967.39,
+  "north": 1446077.233,
   "conf": 1.0,
   "size_pt": 48.72
  },
@@ -715,7 +715,7 @@
   "role": "road_name",
   "text": "476",
   "east": 416804.03,
-  "north": 1446061.03,
+  "north": 1446170.893,
   "conf": 1.0,
   "size_pt": 9.48
  },
@@ -724,7 +724,7 @@
   "role": "road_name",
   "text": "Kellys Rd",
   "east": 418272.67,
-  "north": 1446427.54,
+  "north": 1446537.482,
   "conf": 1.0,
   "size_pt": 24.6
  },
@@ -733,7 +733,7 @@
   "role": "road_name",
   "text": "Ormes Rd",
   "east": 418200.5,
-  "north": 1446262.8,
+  "north": 1446372.706,
   "conf": 1.0,
   "size_pt": 33.6
  },
@@ -742,7 +742,7 @@
   "role": "road_name",
   "text": "3rd St",
   "east": 418407.17,
-  "north": 1446289.04,
+  "north": 1446398.952,
   "conf": 1.0,
   "size_pt": 21.72
  },
@@ -751,7 +751,7 @@
   "role": "road_name",
   "text": "Ist Street",
   "east": 418448.34,
-  "north": 1446263.54,
+  "north": 1446373.446,
   "conf": 1.0,
   "size_pt": 33.48
  },
@@ -760,7 +760,7 @@
   "role": "road_name",
   "text": "ThambusamyStreet",
   "east": 418445.27,
-  "north": 1446409.66,
+  "north": 1446519.598,
   "conf": 1.0,
   "size_pt": 42.96
  },
@@ -769,7 +769,7 @@
   "role": "road_name",
   "text": "Ist Cross StOrmes Rd,",
   "east": 418413.73,
-  "north": 1446120.7,
+  "north": 1446230.576,
   "conf": 1.0,
   "size_pt": 42.36
  },
@@ -778,7 +778,7 @@
   "role": "road_name",
   "text": "Anusuya Avenue",
   "east": 418308.54,
-  "north": 1446115.41,
+  "north": 1446225.285,
   "conf": 1.0,
   "size_pt": 55.8
  },
@@ -787,7 +787,7 @@
   "role": "road_name",
   "text": "Ormes Rd,",
   "east": 417775.08,
-  "north": 1446153.19,
+  "north": 1446263.073,
   "conf": 1.0,
   "size_pt": 34.32
  },
@@ -796,7 +796,7 @@
   "role": "road_name",
   "text": "4th",
   "east": 417776.88,
-  "north": 1446203.13,
+  "north": 1446313.023,
   "conf": 1.0,
   "size_pt": 9.84
  },
@@ -805,7 +805,7 @@
   "role": "road_name",
   "text": "Cross st",
   "east": 417779.0,
-  "north": 1446247.25,
+  "north": 1446357.153,
   "conf": 1.0,
   "size_pt": 28.68
  },
@@ -814,7 +814,7 @@
   "role": "road_name",
   "text": "Ormes Rd,",
   "east": 417893.82,
-  "north": 1446140.7,
+  "north": 1446250.58,
   "conf": 1.0,
   "size_pt": 34.32
  },
@@ -823,7 +823,7 @@
   "role": "road_name",
   "text": "3rd Cross St",
   "east": 417897.1,
-  "north": 1446220.59,
+  "north": 1446330.487,
   "conf": 1.0,
   "size_pt": 44.28
  },
@@ -832,7 +832,7 @@
   "role": "road_name",
   "text": "Harleys Rd",
   "east": 417886.2,
-  "north": 1446425.11,
+  "north": 1446535.051,
   "conf": 1.0,
   "size_pt": 32.64
  },
@@ -841,7 +841,7 @@
   "role": "road_name",
   "text": "Nehata AvenueSundarlal",
   "east": 417751.9,
-  "north": 1446400.03,
+  "north": 1446509.966,
   "conf": 1.0,
   "size_pt": 50.28
  },
@@ -850,7 +850,7 @@
   "role": "road_name",
   "text": "St",
   "east": 417589.68,
-  "north": 1446553.14,
+  "north": 1446663.108,
   "conf": 1.0,
   "size_pt": 6.72
  },
@@ -859,7 +859,7 @@
   "role": "road_name",
   "text": "SivasankaranStreet",
   "east": 417199.82,
-  "north": 1446155.51,
+  "north": 1446265.393,
   "conf": 1.0,
   "size_pt": 33.6
  },
@@ -868,7 +868,7 @@
   "role": "road_name",
   "text": "Thiyagappa Street",
   "east": 417186.59,
-  "north": 1446332.63,
+  "north": 1446442.551,
   "conf": 1.0,
   "size_pt": 60.6
  },
@@ -877,7 +877,7 @@
   "role": "road_name",
   "text": "AppaGarden Street",
   "east": 417278.76,
-  "north": 1446183.87,
+  "north": 1446293.759,
   "conf": 1.0,
   "size_pt": 44.16
  },
@@ -886,7 +886,7 @@
   "role": "road_name",
   "text": "Ramanathan",
   "east": 417031.13,
-  "north": 1445760.75,
+  "north": 1445870.549,
   "conf": 1.0,
   "size_pt": 40.32
  },
@@ -895,7 +895,7 @@
   "role": "road_name",
   "text": "Street",
   "east": 417093.57,
-  "north": 1445775.04,
+  "north": 1445884.842,
   "conf": 1.0,
   "size_pt": 19.2
  },
@@ -904,7 +904,7 @@
   "role": "road_name",
   "text": "New Avadi Rd",
   "east": 416991.98,
-  "north": 1446324.28,
+  "north": 1446434.199,
   "conf": 1.0,
   "size_pt": 48.24
  },
@@ -913,7 +913,7 @@
   "role": "road_name",
   "text": "ThirunarayananAvenue",
   "east": 417018.86,
-  "north": 1446479.6,
+  "north": 1446589.553,
   "conf": 1.0,
   "size_pt": 48.24
  },
@@ -922,7 +922,7 @@
   "role": "road_name",
   "text": "K.G.",
   "east": 417361.52,
-  "north": 1446404.9,
+  "north": 1446514.837,
   "conf": 1.0,
   "size_pt": 11.64
  },
@@ -931,7 +931,7 @@
   "role": "road_name",
   "text": "Road,",
   "east": 417366.39,
-  "north": 1446440.35,
+  "north": 1446550.294,
   "conf": 1.0,
   "size_pt": 17.28
  },
@@ -940,7 +940,7 @@
   "role": "road_name",
   "text": "Ist Street",
   "east": 417372.42,
-  "north": 1446497.16,
+  "north": 1446607.116,
   "conf": 1.0,
   "size_pt": 33.48
  },
@@ -949,7 +949,7 @@
   "role": "road_name",
   "text": "Dharmaraj KollStreet And Lane",
   "east": 416868.69,
-  "north": 1446293.49,
+  "north": 1446403.403,
   "conf": 1.0,
   "size_pt": 57.0
  },
@@ -958,7 +958,7 @@
   "role": "road_name",
   "text": "Agasthiar Street",
   "east": 416859.59,
-  "north": 1446143.45,
+  "north": 1446253.331,
   "conf": 1.0,
   "size_pt": 56.64
  },
@@ -967,7 +967,7 @@
   "role": "road_name",
   "text": "lempleStreet",
   "east": 416844.04,
-  "north": 1446029.82,
+  "north": 1446139.676,
   "conf": 1.0,
   "size_pt": 22.32
  },
@@ -976,7 +976,7 @@
   "role": "road_name",
   "text": "12nd St",
   "east": 416613.13,
-  "north": 1445999.87,
+  "north": 1446109.72,
   "conf": 1.0,
   "size_pt": 23.52
  },
@@ -985,7 +985,7 @@
   "role": "road_name",
   "text": "LakshmiStreet",
   "east": 416859.59,
-  "north": 1445846.03,
+  "north": 1445955.847,
   "conf": 1.0,
   "size_pt": 27.0
  },
@@ -994,7 +994,7 @@
   "role": "road_name",
   "text": "31",
   "east": 416646.25,
-  "north": 1445697.9,
+  "north": 1445807.685,
   "conf": 1.0,
   "size_pt": 6.6
  },
@@ -1003,7 +1003,7 @@
   "role": "road_name",
   "text": "St",
   "east": 417179.29,
-  "north": 1445900.42,
+  "north": 1446010.249,
   "conf": 1.0,
   "size_pt": 6.12
  },
@@ -1012,7 +1012,7 @@
   "role": "road_name",
   "text": "2nd Cross St",
   "east": 418174.25,
-  "north": 1446134.88,
+  "north": 1446244.759,
   "conf": 1.0,
   "size_pt": 46.2
  },
@@ -1021,7 +1021,7 @@
   "role": "road_name",
   "text": "Murthy StDamodar",
   "east": 417191.46,
-  "north": 1446586.46,
+  "north": 1446696.436,
   "conf": 1.0,
   "size_pt": 33.48
  },
@@ -1030,7 +1030,7 @@
   "role": "road_name",
   "text": "Dr.Muniyappa Rd",
   "east": 417969.16,
-  "north": 1446123.14,
+  "north": 1446233.016,
   "conf": 1.0,
   "size_pt": 57.12
  },
@@ -1039,7 +1039,7 @@
   "role": "road_name",
   "text": "Manickeswari St",
   "east": 418047.05,
-  "north": 1446123.24,
+  "north": 1446233.116,
   "conf": 1.0,
   "size_pt": 54.36
  },
@@ -1048,7 +1048,7 @@
   "role": "road_name",
   "text": "Gajapathy St",
   "east": 418101.44,
-  "north": 1446006.96,
+  "north": 1446116.811,
   "conf": 1.0,
   "size_pt": 43.92
  },
@@ -1057,7 +1057,7 @@
   "role": "road_name",
   "text": "Waddels Road",
   "east": 418220.18,
-  "north": 1446079.55,
+  "north": 1446189.417,
   "conf": 1.0,
   "size_pt": 46.56
  },
@@ -1066,7 +1066,7 @@
   "role": "road_name",
   "text": "Thambusamy St",
   "east": 418569.08,
-  "north": 1446444.37,
+  "north": 1446554.315,
   "conf": 1.0,
   "size_pt": 53.4
  },
@@ -1075,7 +1075,7 @@
   "role": "road_name",
   "text": "Ranganathan Avenue",
   "east": 418543.16,
-  "north": 1446364.91,
+  "north": 1446474.838,
   "conf": 1.0,
   "size_pt": 72.0
  },
@@ -1084,7 +1084,7 @@
   "role": "road_name",
   "text": "Purasaiwakkam High",
   "east": 418540.51,
-  "north": 1446627.2,
+  "north": 1446737.184,
   "conf": 1.0,
   "size_pt": 69.24
  },
@@ -1093,7 +1093,7 @@
   "role": "road_name",
   "text": "Rd",
   "east": 418618.29,
-  "north": 1446630.48,
+  "north": 1446740.465,
   "conf": 1.0,
   "size_pt": 8.16
  },
@@ -1102,7 +1102,7 @@
   "role": "road_name",
   "text": "Vasu St,",
   "east": 417724.5,
-  "north": 1445979.88,
+  "north": 1446089.726,
   "conf": 1.0,
   "size_pt": 26.88
  },
@@ -1111,7 +1111,7 @@
   "role": "road_name",
   "text": "Lane",
   "east": 417771.69,
-  "north": 1445980.41,
+  "north": 1446090.256,
   "conf": 1.0,
   "size_pt": 15.12
  },
@@ -1120,7 +1120,7 @@
   "role": "road_name",
   "text": "Kilpauk",
   "east": 417636.13,
-  "north": 1446063.78,
+  "north": 1446173.644,
   "conf": 1.0,
   "size_pt": 23.4
  },
@@ -1129,7 +1129,7 @@
   "role": "road_name",
   "text": "Barnaby Rd",
   "east": 418083.24,
-  "north": 1445853.54,
+  "north": 1445963.359,
   "conf": 1.0,
   "size_pt": 39.84
  },
@@ -1138,7 +1138,7 @@
   "role": "road_name",
   "text": "Millers Rd",
   "east": 418758.72,
-  "north": 1446693.33,
+  "north": 1446803.328,
   "conf": 1.0,
   "size_pt": 33.48
  },
@@ -1147,7 +1147,7 @@
   "role": "road_name",
   "text": "New Avadi Rd",
   "east": 416981.93,
-  "north": 1446603.71,
+  "north": 1446713.689,
   "conf": 1.0,
   "size_pt": 48.0
  },
@@ -1156,7 +1156,7 @@
   "role": "road_name",
   "text": "Thandavaraya Pillai Chatiram Main",
   "east": 416554.18,
-  "north": 1446032.04,
+  "north": 1446141.897,
   "conf": 1.0,
   "size_pt": 117.24
  },
@@ -1165,7 +1165,7 @@
   "role": "road_name",
   "text": "Garden Rd",
   "east": 417655.5,
-  "north": 1446065.58,
+  "north": 1446175.444,
   "conf": 1.0,
   "size_pt": 35.52
  },
@@ -1174,7 +1174,7 @@
   "role": "road_name",
   "text": "1st",
   "east": 416684.35,
-  "north": 1446164.51,
+  "north": 1446274.395,
   "conf": 1.0,
   "size_pt": 8.52
  },
@@ -1183,7 +1183,7 @@
   "role": "location_names",
   "text": "Honey",
   "east": 416685.09,
-  "north": 1446332.85,
+  "north": 1446442.771,
   "conf": 1.0,
   "size_pt": 20.4
  },
@@ -1192,7 +1192,7 @@
   "role": "location_names",
   "text": "Iravels",
   "east": 416731.65,
-  "north": 1446334.12,
+  "north": 1446444.042,
   "conf": 1.0,
   "size_pt": 21.36
  },
@@ -1201,7 +1201,7 @@
   "role": "location_names",
   "text": "DistrictBranchLibrary, Kilpau",
   "east": 417047.75,
-  "north": 1445970.78,
+  "north": 1446080.624,
   "conf": 1.0,
   "size_pt": 48.36
  },
@@ -1210,7 +1210,7 @@
   "role": "location_names",
   "text": "\u2022 TheGuestPharmacy",
   "east": 417462.69,
-  "north": 1445687.96,
+  "north": 1445797.743,
   "conf": 1.0,
   "size_pt": 33.6
  },
@@ -1219,7 +1219,7 @@
   "role": "location_names",
   "text": "Chennai",
   "east": 416983.72,
-  "north": 1445592.62,
+  "north": 1445702.383,
   "conf": 1.0,
   "size_pt": 25.92
  },
@@ -1228,7 +1228,7 @@
   "role": "location_names",
   "text": "Cancer",
   "east": 417034.84,
-  "north": 1445592.62,
+  "north": 1445702.383,
   "conf": 1.0,
   "size_pt": 22.68
  },
@@ -1237,7 +1237,7 @@
   "role": "location_names",
   "text": "Care",
   "east": 417075.79,
-  "north": 1445592.62,
+  "north": 1445702.383,
   "conf": 1.0,
   "size_pt": 14.16
  },
@@ -1246,7 +1246,7 @@
   "role": "location_names",
   "text": "MotsHospital",
   "east": 416997.06,
-  "north": 1446364.38,
+  "north": 1446474.308,
   "conf": 1.0,
   "size_pt": 26.64
  },
@@ -1255,7 +1255,7 @@
   "role": "location_names",
   "text": "LifelineRigidHospital",
   "east": 416947.85,
-  "north": 1445798.95,
+  "north": 1445908.757,
   "conf": 1.0,
   "size_pt": 26.76
  },
@@ -1264,7 +1264,7 @@
   "role": "location_names",
   "text": "M.N. OrthopaedicHospital",
   "east": 416966.58,
-  "north": 1446142.39,
+  "north": 1446252.27,
   "conf": 1.0,
   "size_pt": 54.24
  },
@@ -1273,7 +1273,7 @@
   "role": "location_names",
   "text": "Studio",
   "east": 417003.41,
-  "north": 1445825.4,
+  "north": 1445935.212,
   "conf": 1.0,
   "size_pt": 20.4
  },
@@ -1282,7 +1282,7 @@
   "role": "location_names",
   "text": "11",
   "east": 417036.0,
-  "north": 1445825.4,
+  "north": 1445935.212,
   "conf": 1.0,
   "size_pt": 4.8
  },
@@ -1291,7 +1291,7 @@
   "role": "location_names",
   "text": "Spa",
   "east": 417060.02,
-  "north": 1445824.02,
+  "north": 1445933.832,
   "conf": 1.0,
   "size_pt": 11.64
  },
@@ -1300,7 +1300,7 @@
   "role": "location_names",
   "text": "Pachaiyappa'sCollege",
   "east": 416839.38,
-  "north": 1445710.49,
+  "north": 1445820.278,
   "conf": 1.0,
   "size_pt": 47.28
  },
@@ -1309,7 +1309,7 @@
   "role": "location_names",
   "text": "LandonTowers",
   "east": 417727.04,
-  "north": 1446290.74,
+  "north": 1446400.652,
   "conf": 1.0,
   "size_pt": 20.88
  },
@@ -1318,7 +1318,7 @@
   "role": "location_names",
   "text": "BombayHalwaHouse",
   "east": 418178.7,
-  "north": 1446523.4,
+  "north": 1446633.362,
   "conf": 1.0,
   "size_pt": 24.24
  },
@@ -1327,7 +1327,7 @@
   "role": "location_names",
   "text": "ThaaliCorner",
   "east": 418113.4,
-  "north": 1446561.07,
+  "north": 1446671.04,
   "conf": 1.0,
   "size_pt": 19.32
  },
@@ -1336,7 +1336,7 @@
   "role": "location_names",
   "text": "RightHospitals",
   "east": 417640.79,
-  "north": 1445873.44,
+  "north": 1445983.263,
   "conf": 1.0,
   "size_pt": 27.24
  },
@@ -1345,7 +1345,7 @@
   "role": "location_names",
   "text": "McDonald's",
   "east": 417652.96,
-  "north": 1446354.96,
+  "north": 1446464.886,
   "conf": 1.0,
   "size_pt": 33.12
  },
@@ -1354,7 +1354,7 @@
   "role": "location_names",
   "text": "Cream& Fudge",
   "east": 417837.2,
-  "north": 1446313.06,
+  "north": 1446422.977,
   "conf": 1.0,
   "size_pt": 26.04
  },
@@ -1363,7 +1363,7 @@
   "role": "location_names",
   "text": "Part Time Library,Kilpauk",
   "east": 417720.9,
-  "north": 1446191.07,
+  "north": 1446300.961,
   "conf": 1.0,
   "size_pt": 55.68
  },
@@ -1372,7 +1372,7 @@
   "role": "location_names",
   "text": "LalithaaJewellery",
   "east": 418382.83,
-  "north": 1446603.39,
+  "north": 1446713.369,
   "conf": 1.0,
   "size_pt": 26.52
  },
@@ -1381,7 +1381,7 @@
   "role": "location_names",
   "text": "R.K. GynaecAndMaternity Hospital",
   "east": 418456.06,
-  "north": 1445862.54,
+  "north": 1445972.36,
   "conf": 1.0,
   "size_pt": 56.04
  },
@@ -1390,7 +1390,7 @@
   "role": "location_names",
   "text": "SatishEye Hospital",
   "east": 418359.66,
-  "north": 1446143.14,
+  "north": 1446253.021,
   "conf": 1.0,
   "size_pt": 38.16
  },
@@ -1399,7 +1399,7 @@
   "role": "location_names",
   "text": "AyeshaHospital, Kilpauk",
   "east": 418659.35,
-  "north": 1446527.64,
+  "north": 1446637.603,
   "conf": 1.0,
   "size_pt": 51.12
  },
@@ -1408,7 +1408,7 @@
   "role": "location_names",
   "text": "JayadevPolyclinic Hospital",
   "east": 417850.22,
-  "north": 1445793.13,
+  "north": 1445902.936,
   "conf": 1.0,
   "size_pt": 55.68
  },
@@ -1417,7 +1417,7 @@
   "role": "location_names",
   "text": "New HopeIndianSpecilaity Hosp",
   "east": 417728.94,
-  "north": 1445810.16,
+  "north": 1445919.969,
   "conf": 1.0,
   "size_pt": 46.32
  },
@@ -1426,7 +1426,7 @@
   "role": "location_names",
   "text": "New HopeMedical CentrePvt. Lt",
   "east": 417731.59,
-  "north": 1445753.03,
+  "north": 1445862.827,
   "conf": 1.0,
   "size_pt": 45.24
  },
@@ -1435,7 +1435,7 @@
   "role": "location_names",
   "text": "ToshHospitalsPrivateLimited",
   "east": 417963.77,
-  "north": 1446309.36,
+  "north": 1446419.276,
   "conf": 1.0,
   "size_pt": 27.48
  },
@@ -1444,7 +1444,7 @@
   "role": "location_names",
   "text": "Aditya",
   "east": 418559.45,
-  "north": 1446071.5,
+  "north": 1446181.365,
   "conf": 1.0,
   "size_pt": 18.48
  },
@@ -1453,7 +1453,7 @@
   "role": "location_names",
   "text": "Hospital,",
   "east": 418605.27,
-  "north": 1446071.5,
+  "north": 1446181.365,
   "conf": 1.0,
   "size_pt": 24.84
  },
@@ -1462,7 +1462,7 @@
   "role": "location_names",
   "text": "Chennal",
   "east": 418657.97,
-  "north": 1446072.88,
+  "north": 1446182.746,
   "conf": 1.0,
   "size_pt": 23.4
  },
@@ -1471,7 +1471,7 @@
   "role": "location_names",
   "text": "KumaranHospitalPvt.Ltd.",
   "east": 418608.24,
-  "north": 1445912.48,
+  "north": 1446022.311,
   "conf": 1.0,
   "size_pt": 26.28
  },
@@ -1480,7 +1480,7 @@
   "role": "location_names",
   "text": "KensingtonHospital",
   "east": 418321.35,
-  "north": 1445870.9,
+  "north": 1445980.722,
   "conf": 1.0,
   "size_pt": 32.64
  },
@@ -1489,7 +1489,7 @@
   "role": "location_names",
   "text": "K.K.R.ENTHospital and Research",
   "east": 418213.93,
-  "north": 1445830.9,
+  "north": 1445940.714,
   "conf": 1.0,
   "size_pt": 69.72
  },
@@ -1498,7 +1498,7 @@
   "role": "location_names",
   "text": "Govt KilpaukMedical College",
   "east": 418012.76,
-  "north": 1445833.23,
+  "north": 1445943.044,
   "conf": 1.0,
   "size_pt": 46.8
  },
@@ -1507,7 +1507,7 @@
   "role": "location_names",
   "text": "KMC",
   "east": 418097.1,
-  "north": 1446086.74,
+  "north": 1446196.608,
   "conf": 1.0,
   "size_pt": 12.6
  },
@@ -1516,7 +1516,7 @@
   "role": "location_names",
   "text": "Kilpauk",
   "east": 417899.85,
-  "north": 1445966.54,
+  "north": 1446076.383,
   "conf": 1.0,
   "size_pt": 21.0
  },
@@ -1525,7 +1525,7 @@
   "role": "location_names",
   "text": "AbiramiTheatreBus Stop",
   "east": 418377.01,
-  "north": 1446852.36,
+  "north": 1446962.393,
   "conf": 1.0,
   "size_pt": 27.84
  },
@@ -1534,7 +1534,7 @@
   "role": "location_names",
   "text": "Otteri Nala",
   "east": 417702.17,
-  "north": 1446543.72,
+  "north": 1446653.686,
   "conf": 1.0,
   "size_pt": 32.28
  },
@@ -1543,7 +1543,7 @@
   "role": "location_names",
   "text": "Bridge",
   "east": 417053.25,
-  "north": 1446722.64,
+  "north": 1446832.645,
   "conf": 1.0,
   "size_pt": 20.52
  }

@@ -1,0 +1,12 @@
+{
+ "affine": {
+  "ae": 1.7637430734858985,
+  "be": 408687.26015289174,
+  "an": -1.7640417725091724,
+  "bn": 1445820.4205475585,
+  "swap": false
+ },
+ "dE": -225.0,
+ "dN": 0.0,
+ "cause": "solver used vertical rules of the schedule table outside the map frame"
+}

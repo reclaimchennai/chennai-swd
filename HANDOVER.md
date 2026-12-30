@@ -19,8 +19,10 @@ The single most important thing to understand: **these PDFs are not GeoPDFs.**
 They carry no georeferencing. Every coordinate in this project comes from
 least-squares fitting each sheet's own printed 500 m UTM grid, after OCR'ing the
 grid labels. Median residual is 4.7 cm. If vectors ever land near the Maldives,
-the affine solve failed — that is the failure mode, and `derived/affines.json`
-is where to look.
+the affine solve failed. **A solve can also be wrong by 50-250 m with near-perfect
+residuals**: eleven sheets were (ALIGNMENT_NOTES.md). Low rms and a small distance to the
+nearest road prove nothing. Run `run_graticule_check.py` after any change to the
+georeferencing; it tests each sheet against its own printed lat/long ticks.
 
 The second most important thing: **no text on these sheets is selectable.** It
 is all AutoCAD SHX font glyph outlines. Every number and street name was OCR'd
@@ -83,7 +85,7 @@ component orientation; re-run `run_network.py` first if in doubt.
 
 ## The open problem: inferred links cut through buildings
 
-This is the thing to fix next, and the user has flagged it directly.
+**Done** (`run_route_chords.py`); the section is kept for the reasoning. Current counts are in ALIGNMENT_NOTES.md.
 
 `run_connect.py` exists because cutting each drawn run between its own manholes
 left isolated chains — only 4% of junctions could reach an outfall. It adds:

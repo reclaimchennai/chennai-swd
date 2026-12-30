@@ -1,0 +1,18 @@
+{
+ "register_rows_used": 2370,
+ "register_rows_unparsed": 525,
+ "manholes": {
+  "street not in register": 3594,
+  "no named street within 15 m": 1714,
+  "disagree": 450,
+  "agree": 52,
+  "register_only": 131
+ },
+ "agree_rate": 0.104,
+ "agree_rate_random_street": 0.083,
+ "projects": {
+  "manholes on a 2021 contract street": 4,
+  "  section differs from contract sizes": 2,
+  "  section matches a contract size": 2
+ }
+}

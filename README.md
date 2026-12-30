@@ -13,7 +13,11 @@
 
 ## Accuracy — what to trust
 
-Every level, dimension and drain type is exactly what the sheet's schedule says; `*_raw` columns keep the OCR text so any value can be audited. Geometry is what the sheet draws. Two independent references — OSM road centrelines and GCC's own drain GIS — put the median as-drawn vertex **5 m** from the nearest road/drain, but the following sheets sit **12–20 m off** as a block: wards **95, 103, 108, 112, 133, 140** (also 177, 60 vs the GCC layer). Their grid fits are sound (0.05–1.2 m rms), so the offset is in the sheet content itself, not in the georeferencing; the data is left as drawn and those wards are flagged here rather than silently shifted. Drain type: the OCR never returns a lone `O`; open channels were recovered from vector glyph geometry (57 rows, 99.94 % agreement with the OCR control).
+Every level, dimension and drain type is exactly what the sheet's schedule says; `*_raw` columns keep the OCR text so any value can be audited. Geometry is what the sheet draws. 
+
+**Alignment (revised December 2026, see [ALIGNMENT_NOTES.md](ALIGNMENT_NOTES.md)).** The median as-drawn vertex is about **5 m** from the nearest OSM road, and 106 of 107 sheets match the lat/long graticule printed on them to a median of 0.1 m. An earlier version of this section said wards 95, 103, 108, 112, 133, 140, 177 and 60 sat 12–20 m off and blamed the sheets. Both were wrong: they were **50–250 m** off because the grid solver had locked onto the wrong lines (ward 60: a misprint in the sheet's own northing labels). Wards 132 (12 m), 145 (225 m) and 110 (0.8 m) had the same fault. All 11 are corrected from their printed grids **in `derived/` and the viewer**, flagged `sheet_realigned`, and reversible with `run_align_apply.py --revert`. **`as_drawn/`, the v1.0 shapefiles and the map images below still have the old positions for those 11 wards.** Wards 118, 135 and 136 are a genuine 7–9 m off OSM and were left as drawn. A third reference, 1,625 geocoded GCC complaint points, proved too imprecise to test any single ward.
+
+Drain type: the OCR never returns a lone `O`; open channels were recovered from vector glyph geometry (57 rows, 99.94 % agreement with the OCR control).
 
 Everything is **EPSG:32644** (WGS 84 / UTM zone 44N), the CRS the sheets declare.
 
@@ -33,13 +37,13 @@ Every conduit coloured by its upstream invert — the bed of the drain, in metre
 
 [![Gradient](maps/preview/swd_network_gradient.png)](maps/swd_network_gradient.png)
 
-Fall between surveyed inverts divided by run length. **Red conduits fall uphill in their assigned direction of flow** — 1,362 of them. Some are silted sumps, some are survey noise, and an engineer needs to be able to find them; this map exists to make them findable.
+Fall between surveyed inverts divided by run length. **Red conduits fall uphill in their assigned direction of flow** — 1,394 of them (1,362 in the first build, which the image shows). Some are silted sumps, some are survey noise, and an engineer needs to be able to find them; this map exists to make them findable.
 
 ### What was drawn, and what was inferred
 
 [![Provenance](maps/preview/swd_network_provenance.png)](maps/swd_network_provenance.png)
 
-Provenance, and the most important map here for anyone planning to use the data. Cyan is traced off a sheet. Amber, magenta, blue and violet are connections **this pipeline added** so that water can route — they are not survey. Nothing was invented silently: the 857 schedule chords whose road route ran more than 1.5× the straight line were dropped rather than drawn.
+Provenance, and the most important map here for anyone planning to use the data. Cyan is traced off a sheet. Amber, magenta, blue and violet are connections **this pipeline added** so that water can route — they are not survey. Nothing was invented silently: the 765 schedule chords (857 in the first build, which the image shows) whose road route ran more than 1.5× the straight line were dropped rather than drawn.
 
 ### As drawn on the sheets
 
@@ -92,10 +96,10 @@ as_drawn/                 the network exactly as the sheets draw it  <- ground t
 
 | | `as_drawn/` | `derived/` |
 |---|---|---|
-| conduits | **3,959** — every one traced off a sheet | 6,370 |
-| outfalls | **247**, each marked `(OL)` on a sheet | 450 |
-| cross-ward links | none | 168 |
-| geometry | follows the drawn centreline, ~17.9 vertices per conduit | 2,157 conduits are straight 2-point chords |
+| conduits | **3,959** — every one traced off a sheet | 5,611 |
+| outfalls | **247**, each marked `(OL)` on a sheet | 447 |
+| cross-ward links | none | 179 |
+| geometry | follows the drawn centreline, ~17.9 vertices per conduit | 1,401 inferred links: 1,364 routed along OSM roads, 37 short straight chords |
 | routable? | no — runs stop at ward boundaries | yes, 95% of nodes reach an outfall |
 
 Use `as_drawn/` when you need ground truth or are checking our work against the
@@ -103,10 +107,9 @@ PDFs. Use `derived/` when you need something that drains. `run_as_drawn.py`
 derives the first from the second by stripping the inferred connections back
 out; nothing is re-extracted.
 
-**A caveat on `derived/`.** The 2,157 straight chords are assumptions, and about
-a quarter of them (508) sit more than 20 m from any drawn drain — they cut
-across blocks rather than following the road. Routing them along the street
-network is the main outstanding job; see HANDOVER.md.
+**A caveat on `derived/`.** The 1,401 inferred links are assumptions. `run_route_chords.py`
+routes them along OSM streets and drops any whose route is more than 1.5x the straight line
+(765 dropped).
 
 ### The 3D viewer
 
@@ -271,15 +274,15 @@ parameters, and outfall tailwater levels.
 ## Known limitations
 
 - **Flow direction is partly imposed, not observed.** Surveyed inverts alone
-  leave local sinks, so each component is oriented toward its outlet; 2,202
+  leave local sinks, so each component is oriented toward its outlet; 1,395
   conduits were reversed against their invert gradient and carry
-  `reversed_against_invert`. 1,589 conduits consequently run uphill — some are
+  `reversed_against_invert`. 1,394 conduits consequently run uphill — some are
   genuine silted sumps, some are survey noise. `dir_src` distinguishes `invert`
   (surveyed) from `network` (imposed). Review these before trusting routing.
-- **403 of the outfalls are synthetic** — the lowest node of a component with no
+- **200 of the outfalls are synthetic** — the lowest node of a component with no
   surveyed outlet, flagged `synthetic_outfall`. Only 247 are marked `(OL)` on
   the sheets.
-- **2,157 conduits have inferred geometry** (`schedule_link;geometry_inferred`):
+- **1,401 conduits have inferred geometry** (`schedule_link;geometry_inferred`):
   the connection is real, the straight line between the manholes is not.
 
 - **`swd_conduits` is the attributed subset.** A conduit exists only where two

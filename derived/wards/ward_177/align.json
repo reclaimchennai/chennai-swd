@@ -1,0 +1,12 @@
+{
+ "affine": {
+  "ae": 1.7637430734858985,
+  "be": 412019.29536714207,
+  "an": -1.7638284044509622,
+  "bn": 1437453.767528256,
+  "swap": false
+ },
+ "dE": -250.0,
+ "dN": 0.0,
+ "cause": "sheet labels every 250 m but rules every 500 m; labels were attached to the wrong line"
+}
