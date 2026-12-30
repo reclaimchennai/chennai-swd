@@ -185,8 +185,8 @@ drain top, wall thickness 0 (not surveyed, not drawn).
   is >150 m off in 33 wards). Polygons are clipped to land with the OSM coastline
   (`derived/osm/coastline.json`, ends extended to the bbox so `polygonize` splits it).
   Wards 133 and 171 still disagree with the sheet trace by >150 m — unresolved.
-- Repository trimmed: `GeoPDF/`, `as_drawn/shp/`, `derived/shp/` and the per-ward shapefiles in `derived/wards/` are git-ignored and live in release
-  **v1.0** (218 MB PDFs, 27 MB + 47 MB shapefile zips, built by `zipfile` — `zip` is not installed
+- Repository trimmed: `GeoPDF/`, `as_drawn/shp/`, `derived/shp/` and the per-ward shapefiles in `derived/wards/` are git-ignored. All but the per-ward ones live in release
+  **v1.0** (corrected shapefiles: v1.1, see `ALIGNMENT_NOTES.md`) (218 MB PDFs, 27 MB + 47 MB shapefile zips, built by `zipfile` — `zip` is not installed
   here). History was rewritten (single commit, force-pushed) so the PDFs are not in the clone.
 
 ## 2026-09-05 — sea, and maps in the README

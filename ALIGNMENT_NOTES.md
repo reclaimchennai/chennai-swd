@@ -7,8 +7,8 @@
 - The corrections come from each sheet's own printed grid. Nothing is fitted to OSM or to
   the new GCC data. OSM streets, neighbouring sheets, street names and the lat/long
   graticule printed on the sheets all confirm them independently.
-- `derived/`, `web/data/` and `as_drawn/` are all rebuilt with the corrections. The v1.0 release
-  shapefiles still have the old positions (see "Still to do").
+- `derived/`, `web/data/` and `as_drawn/` are all rebuilt with the corrections. Corrected shapefiles
+  are in release v1.1; the v1.0 shapefiles have the old positions.
 - The new GCC data did not contribute to the corrections. The complaint points are too
   loosely placed to test alignment, and the street register barely agrees with the schedule
   above chance, so no surveyed value was filled from it.
@@ -114,12 +114,12 @@ contradicted the grid printed on the sheets. Compared record by record with the 
 - 713 blank manhole drain types are now filled (678 `C`, 35 `O`). That is unrelated to alignment: the September
   vector-glyph pass had never been re-exported here. No existing drain type changed.
 
-## Still to do
+## Shapefiles and undoing
 
-1. **Release v1.0 shapefiles** (`as_drawn`, `derived` and per-ward) carry the old positions and need a new release.
-   `run_align_apply.py` corrects the per-ward ones when they are unpacked into `derived/wards/`.
-2. To undo: `python run_align_apply.py --revert`, then `run_rebuild.py` and `run_as_drawn.py`. For a single
-   ward, set `"apply": false` in `derived/alignment.json` first and run without `--revert`.
+- Release **v1.1** has the corrected `as_drawn` and `derived` shapefiles, built by `run_release.py`. The PDFs stay in v1.0.
+  v1.0's `swd_drains_dissolved` layer is not in v1.1: no script in the repository produces it.
+- To undo: `python run_align_apply.py --revert`, then `run_rebuild.py` and `run_as_drawn.py`. For a single
+  ward, set `"apply": false` in `derived/alignment.json` first and run without `--revert`.
 
 ## Not updated
 
@@ -136,10 +136,11 @@ python run_rebuild.py              # network -> connect -> route -> web/data
 python run_as_drawn.py             # needs swd_drains.shp and map_context.shp per ward
 python run_enrich.py               # GCC_DATA=...     register cross-check
 python run_export.py --no-swmm     # GeoPackage + shapefiles, keeps the published .inp
-python run_align_check.py          # SHEETS_SRC=<original v1.0 shapefiles> POINTS=...
+python run_release.py              # MAP_CONTEXT=<v1.0 derived/shp>   the release zips
+python run_align_check.py          # SHEETS_SRC=<per-ward folders from the first extraction> POINTS=...
 ```
 
-`run_rebuild.py` needs `swd_drains.shp` for every ward (release v1.0) and the ward / microwatershed /
+`run_rebuild.py` needs `swd_drains.shp` for every ward (written by `run_extract.py`; no release has them) and the ward / microwatershed /
 flood layers that `run_network.py` and `run_floodhist.py` point to. Before anything was changed, this chain
 was run on the original inputs and reproduced the published network exactly: all 5,941 manholes and
 5,513 conduits, same geometry.

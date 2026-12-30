@@ -85,7 +85,7 @@ def digest(path):
 
 def shape_state(path, rec):
     """Affine a shapefile is currently in. The shapefiles are not in git: they
-    are unpacked from release v1.0 at the ORIGINAL positions, possibly after the
+    may be copied in from the first extraction at the ORIGINAL positions, after the
     JSON beside them was already corrected. So each carries its own marker, tied
     to its checksum; a freshly unpacked file does not match and counts as old."""
     m = path + ".align.json"

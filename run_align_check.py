@@ -11,7 +11,7 @@ Per-ward alignment audit, first build vs corrected, against four references.
 None of these is used to compute a correction (that comes off the printed grid,
 see run_align_apply.py), so all of them are free to disagree.
 
-    SHEETS_SRC=<release v1.0 derived/wards with .shp> POINTS=<swd_links_points.geojson> \\
+    SHEETS_SRC=<first-extraction derived/wards with .shp> POINTS=<swd_links_points.geojson> \\
         python run_align_check.py          # -> derived/alignment_check.json / .csv
 
 Shapefiles in SHEETS_SRC must be the ORIGINAL release ones; the correction is
@@ -153,7 +153,7 @@ def audit(job):
 
 def main():
     if not (os.environ.get("SHEETS_SRC") and POINTS):
-        raise SystemExit("set SHEETS_SRC (original v1.0 per-ward folders) and POINTS; see the docstring")
+        raise SystemExit("set SHEETS_SRC (per-ward folders from the first extraction) and POINTS; see the docstring")
     if any(os.path.exists(f"{SRC}/ward_{int(w):03d}/align.json") for w in TABLE):
         raise SystemExit(f"{SRC} is already corrected; the shift would be applied twice")
     init()
